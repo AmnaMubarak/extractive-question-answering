@@ -1,8 +1,4 @@
-"""
-DS5007 Natural Language Processing, Fall 2026
-Programming Assignment 2 — Extractive question answering on SQuAD 1.1
-Amna Mubarak
-25K-8235
+"""Extractive question answering on SQuAD 1.1.
 
 The script predicts the start and end of the answer inside the paragraph.
 

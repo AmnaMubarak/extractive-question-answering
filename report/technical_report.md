@@ -1,8 +1,7 @@
 # Extractive Question Answering on SQuAD 1.1
 
 **Amna Mubarak**\
-DS5007 — Natural Language Processing, Fall 2026\
-Programming Assignment 2\
+Extractive Question Answering on SQuAD 1.1\
 19 November 2026
 
 ## 1. Problem

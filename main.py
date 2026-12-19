@@ -1,8 +1,8 @@
-"""Train, evaluate, and compare the extractive QA models for DS5007 Assignment 2.
+"""Train, evaluate, and compare extractive QA models on SQuAD 1.1.
 
-Approach 1  A small Transformer encoder trained from scratch.
-Approach 2  DistilBERT fine-tuned with truncated paragraphs.
-Approach 3  The same fine-tuning setup with overlapping paragraph windows.
+1. A small Transformer encoder trained from scratch.
+2. DistilBERT fine-tuned with truncated paragraphs.
+3. The same fine-tuning setup with overlapping paragraph windows.
 
 Run `python main.py all` to prepare SQuAD, train every reported model, and write
 the tables and graphs. Individual stages are available as subcommands.
@@ -805,7 +805,7 @@ def run_all(args) -> None:
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(description="DS5007 extractive question answering")
+    parser = argparse.ArgumentParser(description="Extractive question answering on SQuAD 1.1")
     parser.add_argument("--force", action="store_true", help="Retrain even if a completed run exists")
     parser.add_argument("--batch-size", type=int, default=0)
     sub = parser.add_subparsers(dest="command", required=True)

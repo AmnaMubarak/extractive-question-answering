@@ -2,7 +2,7 @@
 
 Examples
 --------
-The assignment's Alan Turing question, using a fine-tuned DistilBERT checkpoint:
+The Alan Turing example, using a fine-tuned DistilBERT checkpoint:
 
     python demo.py --checkpoint checkpoints/distilbert_window
 

@@ -1,6 +1,6 @@
 # Model comparison
 
-DS5007 Assignment 2. Scores are Exact Match and token F1 on the same 1,000 SQuAD 1.1 development questions. Training time is wall-clock time on CPU. The full write-up is `report/Technical_Report.md`. The graphs are in `results/figures/`.
+Scores are Exact Match and token F1 on the same 1,000 SQuAD 1.1 development questions. Training time is wall-clock time on CPU. The full write-up is `report/technical_report.md`. The graphs are in `results/figures/`.
 
 ## The three approaches
 
@@ -34,6 +34,6 @@ These runs use the from-scratch encoder only. The 2-layer, length-128, 2,500-que
 
 More data raises Exact Match slightly. A longer paragraph leaves more answers visible (51.9% at length 64, 96.5% at length 192) and does not raise F1, because the scratch encoder has not learned to use the extra tokens. Four layers gain about one F1 point over one layer and take about four times as long. None of these changes approaches the pretrained models.
 
-## Which approach to submit as the system
+## Which approach to keep
 
 Load `checkpoints/distilbert_window` for prediction. Use truncation only as the ablation that shows what the length limit costs. Use the scratch checkpoints to document architecture, data size, and sequence length. Loading instructions are in `README.md`, and `python demo.py --checkpoint checkpoints/distilbert_window` runs the assignment’s Alan Turing example.

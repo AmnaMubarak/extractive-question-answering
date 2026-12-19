@@ -45,7 +45,7 @@ def download_file(urls: list[str], dest: Path) -> None:
             print(f"Downloading {url}")
             request = urllib.request.Request(
                 url,
-                headers={"User-Agent": "DS5007-extractive-qa/1.0"},
+                headers={"User-Agent": "extractive-qa/1.0"},
             )
             with urllib.request.urlopen(request, timeout=180) as response, dest.open("wb") as handle:
                 shutil.copyfileobj(response, handle)
