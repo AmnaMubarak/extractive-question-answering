@@ -1,0 +1,21 @@
+{
+  "model": "distilbert-base-uncased",
+  "train_questions": 87599,
+  "max_length": 384,
+  "doc_stride": 128,
+  "epochs": 2,
+  "learning_rate": 3e-05,
+  "train_batch": 16,
+  "windows": {
+    "exact_match": 77.03878902554399,
+    "f1": 85.27353791861269,
+    "n": 10570
+  },
+  "truncation": {
+    "exact_match": 76.84957426679281,
+    "f1": 85.06272436921603,
+    "n": 10570
+  },
+  "train_runtime_sec": 1817.5682,
+  "train_loss": 1.1855624185297042
+}

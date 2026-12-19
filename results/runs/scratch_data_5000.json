@@ -1,0 +1,87 @@
+{
+  "name": "scratch_data_5000",
+  "approach": "scratch",
+  "status": "completed",
+  "code_version": "1",
+  "device": "cpu",
+  "n_params": 2973698,
+  "train_features": 5000,
+  "val_features": 400,
+  "dev_features": 1000,
+  "train_answer_visible_pct": 84.92,
+  "dev_answer_visible_pct": 86.5,
+  "config": {
+    "max_length": 128,
+    "doc_stride": 0,
+    "epochs": 5,
+    "batch_size": 32,
+    "body_lr": 0.0003,
+    "head_lr": 0.0003,
+    "weight_decay": 0.01,
+    "max_answer_len": 30,
+    "seed": 42,
+    "train_questions": 5000,
+    "layers": 2,
+    "d_model": 128,
+    "nhead": 4,
+    "dropout": 0.1,
+    "vocab_size": 20000,
+    "unk_rate_dev_pct": 5.879563448427534
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 4.2038401038783375,
+      "val_em": 0.75,
+      "val_f1": 7.830435422613507,
+      "val_n": 400,
+      "epoch_seconds": 25.639050700000098,
+      "lr": 0.0002664780763790665
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.453933319468407,
+      "val_em": 2.5,
+      "val_f1": 9.174583381469612,
+      "val_n": 400,
+      "epoch_seconds": 24.88115689999995,
+      "lr": 0.00019985855728429984
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.1178516536761243,
+      "val_em": 1.75,
+      "val_f1": 8.986497778289692,
+      "val_n": 400,
+      "epoch_seconds": 25.666692299999795,
+      "lr": 0.00013323903818953324
+    },
+    {
+      "epoch": 4,
+      "train_loss": 2.7614253053239954,
+      "val_em": 1.0,
+      "val_f1": 8.237676925735911,
+      "val_n": 400,
+      "epoch_seconds": 24.529314800000066,
+      "lr": 6.661951909476662e-05
+    },
+    {
+      "epoch": 5,
+      "train_loss": 2.314021517516701,
+      "val_em": 1.0,
+      "val_f1": 8.532319061981052,
+      "val_n": 400,
+      "epoch_seconds": 25.4513907999999,
+      "lr": 0.0
+    }
+  ],
+  "best_epoch": 2,
+  "best_val_f1": 9.174583381469612,
+  "train_seconds": 126.18087409999998,
+  "wall_seconds": 128.40449380000018,
+  "dev": {
+    "exact_match": 3.1,
+    "f1": 8.192796889359123,
+    "n": 1000
+  }
+}

@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Weights and archives (GitHub file limit is 100 MB)
+checkpoints/**/*.bin
+checkpoints/**/*.pt
+checkpoints/**/*.safetensors
+*.zip
+
+# SQuAD JSON is downloaded by `python main.py self-check` / `all`
+data/train-v1.1.json
+data/dev-v1.1.json
+data/word_vocab.json
+
+# Large per-example dumps; metrics live in results/runs/
+results/predictions/

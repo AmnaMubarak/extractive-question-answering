@@ -1,0 +1,155 @@
+{
+  "character": [
+    {
+      "first_chars": 100,
+      "coverage": 20.0,
+      "n": 1000
+    },
+    {
+      "first_chars": 200,
+      "coverage": 38.9,
+      "n": 1000
+    },
+    {
+      "first_chars": 400,
+      "coverage": 65.2,
+      "n": 1000
+    },
+    {
+      "first_chars": 600,
+      "coverage": 85.2,
+      "n": 1000
+    },
+    {
+      "first_chars": 800,
+      "coverage": 94.0,
+      "n": 1000
+    },
+    {
+      "first_chars": 1200,
+      "coverage": 98.9,
+      "n": 1000
+    },
+    {
+      "first_chars": 2000,
+      "coverage": 99.9,
+      "n": 1000
+    }
+  ],
+  "word_tokenizer": [
+    {
+      "max_length": 48,
+      "doc_stride": 12,
+      "n": 1000,
+      "truncation_coverage": 37.6,
+      "window_coverage": 100.0,
+      "avg_windows": 7.044
+    },
+    {
+      "max_length": 64,
+      "doc_stride": 20,
+      "n": 1000,
+      "truncation_coverage": 51.9,
+      "window_coverage": 100.0,
+      "avg_windows": 4.87
+    },
+    {
+      "max_length": 96,
+      "doc_stride": 36,
+      "n": 1000,
+      "truncation_coverage": 71.4,
+      "window_coverage": 100.0,
+      "avg_windows": 2.939
+    },
+    {
+      "max_length": 128,
+      "doc_stride": 48,
+      "n": 1000,
+      "truncation_coverage": 86.5,
+      "window_coverage": 100.0,
+      "avg_windows": 2.002
+    },
+    {
+      "max_length": 192,
+      "doc_stride": 48,
+      "n": 1000,
+      "truncation_coverage": 96.5,
+      "window_coverage": 100.0,
+      "avg_windows": 1.259
+    },
+    {
+      "max_length": 256,
+      "doc_stride": 48,
+      "n": 1000,
+      "truncation_coverage": 99.1,
+      "window_coverage": 100.0,
+      "avg_windows": 1.073
+    },
+    {
+      "max_length": 384,
+      "doc_stride": 48,
+      "n": 1000,
+      "truncation_coverage": 100.0,
+      "window_coverage": 100.0,
+      "avg_windows": 1.008
+    }
+  ],
+  "wordpiece": [
+    {
+      "max_length": 48,
+      "doc_stride": 12,
+      "n": 1000,
+      "truncation_coverage": 34.9,
+      "window_coverage": 99.9,
+      "avg_windows": 8.126
+    },
+    {
+      "max_length": 64,
+      "doc_stride": 20,
+      "n": 1000,
+      "truncation_coverage": 47.1,
+      "window_coverage": 100.0,
+      "avg_windows": 5.5
+    },
+    {
+      "max_length": 96,
+      "doc_stride": 36,
+      "n": 1000,
+      "truncation_coverage": 67.5,
+      "window_coverage": 100.0,
+      "avg_windows": 3.287
+    },
+    {
+      "max_length": 128,
+      "doc_stride": 48,
+      "n": 1000,
+      "truncation_coverage": 83.1,
+      "window_coverage": 100.0,
+      "avg_windows": 2.25
+    },
+    {
+      "max_length": 192,
+      "doc_stride": 48,
+      "n": 1000,
+      "truncation_coverage": 95.5,
+      "window_coverage": 100.0,
+      "avg_windows": 1.365
+    },
+    {
+      "max_length": 256,
+      "doc_stride": 48,
+      "n": 1000,
+      "truncation_coverage": 98.8,
+      "window_coverage": 100.0,
+      "avg_windows": 1.118
+    },
+    {
+      "max_length": 384,
+      "doc_stride": 48,
+      "n": 1000,
+      "truncation_coverage": 100.0,
+      "window_coverage": 100.0,
+      "avg_windows": 1.011
+    }
+  ]
+}

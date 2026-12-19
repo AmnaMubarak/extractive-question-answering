@@ -1,0 +1,87 @@
+{
+  "name": "scratch_len_192",
+  "approach": "scratch",
+  "status": "completed",
+  "code_version": "1",
+  "device": "cpu",
+  "n_params": 2981890,
+  "train_features": 2500,
+  "val_features": 400,
+  "dev_features": 1000,
+  "train_answer_visible_pct": 95.88,
+  "dev_answer_visible_pct": 96.5,
+  "config": {
+    "max_length": 192,
+    "doc_stride": 0,
+    "epochs": 5,
+    "batch_size": 32,
+    "body_lr": 0.0003,
+    "head_lr": 0.0003,
+    "weight_decay": 0.01,
+    "max_answer_len": 30,
+    "seed": 42,
+    "train_questions": 2500,
+    "layers": 2,
+    "d_model": 128,
+    "nhead": 4,
+    "dropout": 0.1,
+    "vocab_size": 20000,
+    "unk_rate_dev_pct": 5.879563448427534
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 4.669633835176878,
+      "val_em": 1.75,
+      "val_f1": 8.154501455376852,
+      "val_n": 400,
+      "epoch_seconds": 19.277287800000067,
+      "lr": 0.0002662921348314606
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.8240745701367342,
+      "val_em": 1.75,
+      "val_f1": 7.734803056321304,
+      "val_n": 400,
+      "epoch_seconds": 19.19272920000003,
+      "lr": 0.0001997191011235955
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.382041825523859,
+      "val_em": 2.25,
+      "val_f1": 7.219231633887295,
+      "val_n": 400,
+      "epoch_seconds": 20.69452149999961,
+      "lr": 0.0001331460674157303
+    },
+    {
+      "epoch": 4,
+      "train_loss": 3.145356341253353,
+      "val_em": 1.5,
+      "val_f1": 6.415574036972147,
+      "val_n": 400,
+      "epoch_seconds": 20.028833900000336,
+      "lr": 6.657303370786515e-05
+    },
+    {
+      "epoch": 5,
+      "train_loss": 2.9720006713384315,
+      "val_em": 1.25,
+      "val_f1": 6.35561618081864,
+      "val_n": 400,
+      "epoch_seconds": 19.490296200000103,
+      "lr": 0.0
+    }
+  ],
+  "best_epoch": 1,
+  "best_val_f1": 8.154501455376852,
+  "train_seconds": 98.69249499999978,
+  "wall_seconds": 101.65989590000027,
+  "dev": {
+    "exact_match": 1.7,
+    "f1": 7.573182804248685,
+    "n": 1000
+  }
+}

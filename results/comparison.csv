@@ -1,0 +1,10 @@
+name,approach,params,train_questions,max_length,doc_stride,layers,epochs,train_minutes,best_epoch,best_val_f1,dev_em,dev_f1,dev_n,dev_answer_visible_pct,device
+distilbert_trunc,distilbert_trunc,66364418,1500,128,0,,2,18.28,2,35.35,26.8,36.25,1000,83.1,cpu
+distilbert_window,distilbert_window,66364418,1500,128,48,,2,29.26,2,46.69,40.6,50.89,1000,100.0,cpu
+scratch_data_2500,scratch,2973698,2500,128,0,2,5,1.37,2,7.69,2.5,6.64,1000,86.5,cpu
+scratch_data_5000,scratch,2973698,5000,128,0,2,5,2.1,2,9.17,3.1,8.19,1000,86.5,cpu
+scratch_data_800,scratch,2973698,800,128,0,2,5,0.79,2,6.18,1.6,8.24,1000,86.5,cpu
+scratch_layers_1,scratch,2775426,2500,128,0,1,5,0.63,1,6.88,1.5,6.2,1000,86.5,cpu
+scratch_layers_4,scratch,3370242,2500,128,0,4,5,2.33,2,7.06,2.3,7.62,1000,86.5,cpu
+scratch_len_192,scratch,2981890,2500,192,0,2,5,1.64,1,8.15,1.7,7.57,1000,96.5,cpu
+scratch_len_64,scratch,2965506,2500,64,0,2,5,0.69,3,7.14,2.4,7.34,1000,51.9,cpu

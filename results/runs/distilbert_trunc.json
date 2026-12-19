@@ -1,0 +1,55 @@
+{
+  "name": "distilbert_trunc",
+  "approach": "distilbert_trunc",
+  "status": "completed",
+  "code_version": "1",
+  "device": "cpu",
+  "n_params": 66364418,
+  "train_features": 1500,
+  "val_features": 400,
+  "dev_features": 1000,
+  "train_answer_visible_pct": 81.86666666666666,
+  "dev_answer_visible_pct": 83.1,
+  "config": {
+    "max_length": 128,
+    "doc_stride": 0,
+    "epochs": 2,
+    "batch_size": 8,
+    "body_lr": 3e-05,
+    "head_lr": 0.0001,
+    "weight_decay": 0.01,
+    "max_answer_len": 30,
+    "seed": 42,
+    "train_questions": 1500,
+    "pretrained": "distilbert-base-uncased"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 3.5905666769819056,
+      "val_em": 14.75,
+      "val_f1": 25.131645785678963,
+      "val_n": 400,
+      "epoch_seconds": 359.7351771,
+      "lr": 1.663716814159292e-05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.1783871977253164,
+      "val_em": 24.5,
+      "val_f1": 35.34791441855841,
+      "val_n": 400,
+      "epoch_seconds": 736.4125113,
+      "lr": 0.0
+    }
+  ],
+  "best_epoch": 2,
+  "best_val_f1": 35.34791441855841,
+  "train_seconds": 1096.5061256000001,
+  "wall_seconds": 1291.8668851999998,
+  "dev": {
+    "exact_match": 26.8,
+    "f1": 36.245073735895296,
+    "n": 1000
+  }
+}

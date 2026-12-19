@@ -1,0 +1,279 @@
+{
+  "model": "distilbert_window",
+  "breakdown": [
+    {
+      "category": "single-word",
+      "n": 124,
+      "exact_match": 30.64516129032258,
+      "f1": 39.74846155985674,
+      "answer_visible_pct": 100.0
+    },
+    {
+      "category": "multi-word",
+      "n": 238,
+      "exact_match": 32.773109243697476,
+      "f1": 46.92921071969064,
+      "answer_visible_pct": 100.0
+    },
+    {
+      "category": "name",
+      "n": 283,
+      "exact_match": 42.04946996466431,
+      "f1": 52.949235776802,
+      "answer_visible_pct": 100.0
+    },
+    {
+      "category": "number",
+      "n": 116,
+      "exact_match": 43.10344827586207,
+      "f1": 52.779254520259,
+      "answer_visible_pct": 100.0
+    },
+    {
+      "category": "date",
+      "n": 97,
+      "exact_match": 62.88659793814433,
+      "f1": 67.62421683338667,
+      "answer_visible_pct": 100.0
+    },
+    {
+      "category": "other",
+      "n": 142,
+      "exact_match": 42.25352112676056,
+      "f1": 50.162484743655966,
+      "answer_visible_pct": 100.0
+    }
+  ],
+  "errors": [
+    {
+      "id": "56f84760aef2371900625f82",
+      "title": "Martin_Luther",
+      "category": "date",
+      "question": "When did Zwilling and Karistadt become active at Wittenberg?",
+      "gold": "June 1521",
+      "prediction": "Christmas",
+      "exact_match": 0.0,
+      "f1": 0.0,
+      "answer_visible": true,
+      "context_snippet": "...ugustinian Gabriel Zwilling, embarked on a radical programme of reform there in June 1521, exceeding anything envisaged by Luther. The reforms provoked disturbances, inc...",
+      "reason": "The predicted words do not overlap the gold answer. The paragraph usually contains another entity of a similar type, and the model selected that one. Several numbers or dates in one paragraph are a common source of this confusion."
+    },
+    {
+      "id": "56bf2afe3aeaaa14008c9545",
+      "title": "Super_Bowl_50",
+      "category": "date",
+      "question": "When did the Packers arrive at a record of 13-0?",
+      "gold": "2011",
+      "prediction": "Green Bay Packers",
+      "exact_match": 0.0,
+      "f1": 0.0,
+      "answer_visible": true,
+      "context_snippet": "...king the 13\u20130 record previously shared with the 2009 New Orleans Saints and the 2011 Green Bay Packers. With their NFC-best 15\u20131 regular season record, the Panthers...",
+      "reason": "The predicted words do not overlap the gold answer. The paragraph usually contains another entity of a similar type, and the model selected that one. Several numbers or dates in one paragraph are a common source of this confusion."
+    },
+    {
+      "id": "57280e323acd2414000df34d",
+      "title": "Doctor_Who",
+      "category": "date",
+      "question": "In what year was the 20th Anniversary special aired?",
+      "gold": "1983",
+      "prediction": "Five Doctors",
+      "exact_match": 0.0,
+      "f1": 0.0,
+      "answer_visible": true,
+      "context_snippet": "...at he was then currently in his fifth incarnation. Later that same year, during 1983's 20th Anniversary special The Five Doctors, the First Doctor enquires as to th...",
+      "reason": "The predicted words do not overlap the gold answer. The paragraph usually contains another entity of a similar type, and the model selected that one. Several numbers or dates in one paragraph are a common source of this confusion."
+    },
+    {
+      "id": "56beb57b3aeaaa14008c927a",
+      "title": "Super_Bowl_50",
+      "category": "number",
+      "question": "How many picks did Peyton Manning throw in the season?",
+      "gold": "17",
+      "prediction": "2,249 yards",
+      "exact_match": 0.0,
+      "f1": 0.0,
+      "answer_visible": true,
+      "context_snippet": "...reer-low 67.9 passer rating, throwing for 2,249 yards and nine touchdowns, with 17 interceptions. In contrast, Osweiler threw for 1,967 yards, 10 touchdowns and s...",
+      "reason": "The predicted words do not overlap the gold answer. The paragraph usually contains another entity of a similar type, and the model selected that one. Several numbers or dates in one paragraph are a common source of this confusion."
+    },
+    {
+      "id": "56bec0dd3aeaaa14008c935b",
+      "title": "Super_Bowl_50",
+      "category": "number",
+      "question": "What was the resolution of the cameras used in the EyeVision 360 system?",
+      "gold": "5K",
+      "prediction": "36",
+      "exact_match": 0.0,
+      "f1": 0.0,
+      "answer_visible": true,
+      "context_snippet": "...s last used in Super Bowl XXXV; for Super Bowl 50, the cameras were upgraded to 5K resolution.)",
+      "reason": "The predicted words do not overlap the gold answer. The paragraph usually contains another entity of a similar type, and the model selected that one. Several numbers or dates in one paragraph are a common source of this confusion."
+    },
+    {
+      "id": "56beca913aeaaa14008c946d",
+      "title": "Super_Bowl_50",
+      "category": "number",
+      "question": "On what yard line did Carolina begin with 4:51 left in the game?",
+      "gold": "24",
+      "prediction": "regulation",
+      "exact_match": 0.0,
+      "f1": 0.0,
+      "answer_visible": true,
+      "context_snippet": "With 4:51 left in regulation, Carolina got the ball on their own 24-yard line with a chance to mount a game-winning drive, and soon faced 3rd-and-9...",
+      "reason": "The predicted words do not overlap the gold answer. The paragraph usually contains another entity of a similar type, and the model selected that one. Several numbers or dates in one paragraph are a common source of this confusion."
+    },
+    {
+      "id": "5733647e4776f419006609b2",
+      "title": "Warsaw",
+      "category": "name",
+      "question": "What monument is in memory of the largest insurrection of WWII?",
+      "gold": "Warsaw Uprising Monument",
+      "prediction": "Wincenty Ku\u0107ma was erected in memory of the largest insurrection of World War II",
+      "exact_match": 0.0,
+      "f1": 0.0,
+      "answer_visible": true,
+      "context_snippet": "...as messengers and frontline troops in the Warsaw Uprising, while the impressive Warsaw Uprising Monument by Wincenty Ku\u0107ma was erected in memory of the largest insurrection of World Wa...",
+      "reason": "The predicted words do not overlap the gold answer. The paragraph usually contains another entity of a similar type, and the model selected that one. Person and place names in the same passage are easy to swap when the question is underspecified to the model."
+    },
+    {
+      "id": "56bf3fd53aeaaa14008c9591",
+      "title": "Super_Bowl_50",
+      "category": "name",
+      "question": "What team was the winner of Super Bowl XXXIII?",
+      "gold": "Broncos",
+      "prediction": "Peyton Manning",
+      "exact_match": 0.0,
+      "f1": 0.0,
+      "answer_visible": true,
+      "context_snippet": "... in a Super Bowl at age 39. The past record was held by John Elway, who led the Broncos to victory in Super Bowl XXXIII at age 38 and is currently Denver's Executive V...",
+      "reason": "The predicted words do not overlap the gold answer. The paragraph usually contains another entity of a similar type, and the model selected that one. Person and place names in the same passage are easy to swap when the question is underspecified to the model."
+    },
+    {
+      "id": "5725bf2e89a1e219009abdd1",
+      "title": "Apollo_program",
+      "category": "name",
+      "question": "President Johnson issued an executive order to rename the Launch Operations Center after whom?",
+      "gold": "Kennedy",
+      "prediction": "1963",
+      "exact_match": 0.0,
+      "f1": 0.0,
+      "answer_visible": true,
+      "context_snippet": "...ve order on November 29, 1963, to rename the LOC and Cape Canaveral in honor of Kennedy.",
+      "reason": "The predicted words do not overlap the gold answer. The paragraph usually contains another entity of a similar type, and the model selected that one. Person and place names in the same passage are easy to swap when the question is underspecified to the model."
+    },
+    {
+      "id": "572ff673b2c2fd140056866a",
+      "title": "Rhine",
+      "category": "multi-word",
+      "question": "Where does the Delta in the Netherlands begin?",
+      "gold": "Millingen aan de Rijn,",
+      "prediction": "Lake Constance",
+      "exact_match": 0.0,
+      "f1": 0.0,
+      "answer_visible": true,
+      "context_snippet": "...e-Meuse Delta, the most important natural region of the Netherlands begins near Millingen aan de Rijn, close to the Dutch-German border with the division of the Rhine into Waal and N...",
+      "reason": "The predicted words do not overlap the gold answer. The paragraph usually contains another entity of a similar type, and the model selected that one. Multi-word answers leave more chances to start or stop on the wrong token."
+    },
+    {
+      "id": "572ff626947a6a140053ce8f",
+      "title": "Islamism",
+      "category": "multi-word",
+      "question": "What aspects of life does Islamism seek to integrate itself into?",
+      "gold": "all spheres of life.",
+      "prediction": "Political Islam",
+      "exact_match": 0.0,
+      "f1": 0.0,
+      "answer_visible": true,
+      "context_snippet": "...moral conservatism, literalism, and the attempt \"to implement Islamic values in all spheres of life.\" Islamism favors the reordering of government and society in accordance with th...",
+      "reason": "The predicted words do not overlap the gold answer. The paragraph usually contains another entity of a similar type, and the model selected that one. Multi-word answers leave more chances to start or stop on the wrong token."
+    },
+    {
+      "id": "56e764e200c9c71400d77092",
+      "title": "Teacher",
+      "category": "multi-word",
+      "question": "What is strongly linked to good student-teacher relationships?",
+      "gold": "student motivation and attitudes towards school",
+      "prediction": "Enthusiastic teachers are particularly good at creating beneficial relations with their students",
+      "exact_match": 0.0,
+      "f1": 0.0,
+      "answer_visible": true,
+      "context_snippet": "Research shows that student motivation and attitudes towards school are closely linked to student-teacher relationships. Enthusiastic teachers are ...",
+      "reason": "The predicted words do not overlap the gold answer. The paragraph usually contains another entity of a similar type, and the model selected that one. Multi-word answers leave more chances to start or stop on the wrong token."
+    }
+  ],
+  "recovered_by_windows": [
+    {
+      "id": "5726938af1498d1400e8e449",
+      "question": "How often do Parliament elections take place?",
+      "gold": "every five years",
+      "truncation_prediction": "citizens of smallest countries",
+      "window_prediction": "five years",
+      "answer_start": 1698,
+      "context_chars": 3326
+    },
+    {
+      "id": "56beb4e43aeaaa14008c9269",
+      "question": "Who is Denver's defensive coordinator?",
+      "gold": "Wade Phillips",
+      "truncation_prediction": "John Fox",
+      "window_prediction": "Wade Phillips",
+      "answer_start": 1640,
+      "context_chars": 2060
+    },
+    {
+      "id": "57269c06708984140094cba3",
+      "question": "Who designed the bronze doors used as the main entrance to the museum?",
+      "gold": "James Gamble & Reuben Townroe",
+      "truncation_prediction": "Peace, which was started but never finished. To the east of this were additional galleries, the decoration of which was the work of another designer Owen Jones",
+      "window_prediction": "James Gamble & Reuben Townroe",
+      "answer_start": 1541,
+      "context_chars": 2165
+    },
+    {
+      "id": "572a12386aef051400155237",
+      "question": "Sleep hormone release supports formation of immune memory by initiating what immune response?",
+      "gold": "Th1 immune responses",
+      "truncation_prediction": "pituitary growth hormone, and prolactin",
+      "window_prediction": "Th1",
+      "answer_start": 1356,
+      "context_chars": 1377
+    },
+    {
+      "id": "572691bedd62a815002e89de",
+      "question": "When was the Cretaceous-Paleogen extinction occur?",
+      "gold": "65.5 million years ago",
+      "truncation_prediction": "ctenophores except the beroids have cydippid-like larvae",
+      "window_prediction": "65.5 million years ago",
+      "answer_start": 1272,
+      "context_chars": 1552
+    },
+    {
+      "id": "57376828c3c5551400e51ebb",
+      "question": "How do you avoid problems when determining forces involved on an object from two or more sources?",
+      "gold": "Associating forces with vectors",
+      "truncation_prediction": "two forces act on the same object",
+      "window_prediction": "Associating forces with vectors",
+      "answer_start": 1188,
+      "context_chars": 1241
+    },
+    {
+      "id": "57113639a58dae1900cd6d1c",
+      "question": "What class of ships is an example of large passenger liners?",
+      "gold": "Olympic",
+      "truncation_prediction": "multiple expansion engine",
+      "window_prediction": "Olympic class",
+      "answer_start": 1178,
+      "context_chars": 1291
+    },
+    {
+      "id": "572883153acd2414000dfa73",
+      "question": "Where were Persians more successful compared to Chinese in the Yuan?",
+      "gold": "Ilkhanate",
+      "truncation_prediction": "Mongolian patrimonial feudalism and the traditional Chinese autocratic-bureaucratic system",
+      "window_prediction": "Ilkhanate",
+      "answer_start": 1130,
+      "context_chars": 1585
+    }
+  ]
+}
